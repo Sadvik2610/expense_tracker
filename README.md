@@ -54,5 +54,5 @@ Search and filter transactions
 
 Author
 
-Sadvik – Full-Stack Developer (Fresher)
-GitHub: [your-github-link]
+Sadvik
+GitHub: https://github.com/Sadvik2610
